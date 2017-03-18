@@ -13,4 +13,5 @@ This is a very small project that serves one purpose, and is guided by one conce
 
 - Add score
 - Add timer
+- Actually do something when the time finishes (Game Over and restart on key press, for example)
 - Add records
